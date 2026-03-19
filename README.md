@@ -358,6 +358,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ by [Your Name]** - Demonstrating advanced Django development skills and healthcare domain knowledge.
+**Built with ❤️ by Anass** - Demonstrating advanced Django development skills and healthcare domain knowledge.
 
-*For questions or support, please open an issue or contact [your.email@example.com]*
+*For questions or support, please open an issue or contact [anassladraoui@gmail.com]*
